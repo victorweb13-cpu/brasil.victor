@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Símbolos Nacionais do Brasil</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background-color: #ddd9ce; /* mesma cor do simbolos.html */
+      text-align: center;
+      color: #003300;
+    }
+
+    header {
+      background-color: #009739;
+      color: white;
+      padding: 20px 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+
+    main {
+      padding: 30px;
+    }
+
+    .simbolos {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .simbolo img {
+      width: 200px;
+      border-radius: 10px;
+      border: 2px solid #004aad;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .simbolo p {
+      margin-top: 8px;
+      font-weight: bold;
+    }
+
+    h3 {
+      color: #009739;
+      margin-top: 20px;
+    }
+
+    a {
+      display: inline-block;
+      padding: 12px 25px;
+      margin: 10px 0;
+      background-color: #004aad;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    a:hover {
+      background-color: #0066cc;
+    }
+
+    /* Botão "Saiba mais" com cor da bandeira */
+    .botao-brasil {
+      background-color: #ffdf00;
+      color: #003300;
+      font-weight: bold;
+      border-radius: 10px;
+    }
+
+    .botao-brasil:hover {
+      background-color: #ffe94d;
+    }
+
+    iframe {
+      width: 60%;
+      height: 300px;
+      border: 2px solid #004aad;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    footer {
+      margin-top: 50px;
+      background-color: #009739;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      border-top: 3px solid #ffdf00;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Símbolos Nacionais do Brasil</h1>
+  </header>
+
+  <main>
+    <section class="simbolos">
+      <div class="simbolo">
+        <img src="imagens/bandeira_brasil.jpg" alt="Bandeira do Brasil">
+        <p>Bandeira do Brasil</p>
+      </div>
+      <div class="simbolo">
+        <img src="imagens/brasao_republica.jpg" alt="Brasão da República">
+        <p>Brasão da República</p>
+      </div>
+    </section>
+
+    <audio controls>
+      <source src="audios/hino_nacional.mp3" type="audio/mpeg">
+      Seu navegador não suporta áudio.
+    </audio>
+
+    <h3>Símbolos Nacionais do Brasil</h3>
+    <p>
+      Os símbolos nacionais do Brasil são representações oficiais que identificam e representam a nação brasileira.
+      Entre eles estão a Bandeira, o Hino Nacional, as Armas Nacionais (Brasão) e o Selo Nacional.
+      Cada um possui um significado histórico e cultural que reforça a identidade e o orgulho do nosso país.
+    </p>
+
+    <h3 class="texto-titulo">Região Sudeste do Brasil</h3>
+    <table style="margin: 0 auto; border-collapse: collapse; width: 60%;">
+      <tr style="background-color: #009739; color: white;">
+        <th style="padding: 8px; border: 1px solid #004aad;">Estado</th>
+        <th style="padding: 8px; border: 1px solid #004aad;">Capital</th>
+      </tr>
+      <tr style="background-color: #f2f2f2;">
+        <td style="padding: 8px; border: 1px solid #004aad;">São Paulo</td>
+        <td style="padding: 8px; border: 1px solid #004aad;">São Paulo</td>
+      </tr>
+      <tr style="background-color: #ffffff;">
+        <td style="padding: 8px; border: 1px solid #004aad;">Minas Gerais</td>
+        <td style="padding: 8px; border: 1px solid #004aad;">Belo Horizonte</td>
+      </tr>
+      <tr style="background-color: #f2f2f2;">
+        <td style="padding: 8px; border: 1px solid #004aad;">Rio de Janeiro</td>
+        <td style="padding: 8px; border: 1px solid #004aad;">Rio de Janeiro</td>
+      </tr>
+      <tr style="background-color: #ffffff;">
+        <td style="padding: 8px; border: 1px solid #004aad;">Espírito Santo</td>
+        <td style="padding: 8px; border: 1px solid #004aad;">Vitória</td>
+      </tr>
+    </table>
+
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d582013.123456!2d-44.000000!3d-20.000000!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sRegi%C3%A3o%20Sudeste%2C%20Brasil!5e0!3m2!1spt-BR!2sbr!4v1600000000000"
+      allowfullscreen="" loading="lazy"></iframe>
+
+    <br>
+
+    <a href="https://youtu.be/a1_301-naWI?si=tqn0L00M80wYWsvT" target="_blank" class="botao-brasil">
+      🇧🇷 Saiba mais sobre o Brasil
+    </a>
+
+    <br><br>
+
+    <a href="https://youtu.be/x_cuDao5ngI" target="_blank">Brasões da República</a>
+    <br>
+    <a href="simbolos.html">Mais símbolos nacionais</a>
+  </main>
+
+  <footer>
+    © 2025 criado por Victor Coimbra 🇧🇷
+  </footer>
+
+</body>
+</html>
